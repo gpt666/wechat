@@ -1,5 +1,8 @@
 {
   "name": "WeChat Clone",
   "description": "A high-fidelity mobile web chat interface mimicking WeChat, featuring real-time AI conversation powered by Google Gemini 2.5 Flash.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
 }

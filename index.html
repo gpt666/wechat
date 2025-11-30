@@ -6,6 +6,15 @@
     <title>WeChat Clone</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
+      /* Ensure full height/width for the app root to support full screen */
+      html, body, #root {
+        height: 100%;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+      }
+
       /* Custom scrollbar hiding for a cleaner mobile look */
       .no-scrollbar::-webkit-scrollbar {
         display: none;
